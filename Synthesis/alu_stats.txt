@@ -1,0 +1,24 @@
+
+4. Printing statistics.
+
+=== ALU_RTL ===
+
+   Number of wires:                655
+   Number of wire bits:            678
+   Number of public wires:           7
+   Number of public wire bits:      30
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                659
+     $_ANDNOT_                     263
+     $_AND_                         15
+     $_MUX_                         46
+     $_NAND_                        16
+     $_NOR_                         40
+     $_NOT_                         39
+     $_ORNOT_                       20
+     $_OR_                         136
+     $_XNOR_                         7
+     $_XOR_                         77
+
