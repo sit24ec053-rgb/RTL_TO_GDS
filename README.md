@@ -1,51 +1,54 @@
+## RTL Synthesis using Yosys
 
-# 8-bit Calculator — RTL to GDS
+The 8-bit ALU RTL was synthesized using **Yosys** to convert the Verilog design into a gate-level logic representation.
 
-## Project Overview
-An 8-bit combinational calculator designed using
-Verilog RTL.
+### Synthesis Flow
 
-The project aims to demonstrate the complete
-digital ASIC design flow from RTL design
-to physical layout.
+```text
+ALU RTL
+   ↓
+Yosys Synthesis
+   ↓
+Logic Optimization
+   ↓
+Gate-Level Netlist
+   ↓
+Synthesis Statistics
+```
 
-## Features
-- Addition
-- Subtraction
-- AND
-- OR
-- XOR
-- NOT
-- Left shift
-- Right shift
-- Carry, zero and overflow flags
+### Synthesis Statistics
 
-## Architecture
-To be added.
+| Parameter | Result |
+|---|---:|
+| Total logic cells | 659 |
+| Number of wires | 655 |
+| Number of wire bits | 678 |
+| Public wires | 7 |
+| Public wire bits | 30 |
+| Memory bits | 0 |
+| Processes remaining | 0 |
 
-## RTL Design
-To be added.
+### Cell Breakdown
 
-## Functional Verification
-To be added.
+| Logic Cell | Count |
+|---|---:|
+| ANDNOT | 263 |
+| AND | 15 |
+| MUX | 46 |
+| NAND | 16 |
+| NOR | 40 |
+| NOT | 39 |
+| ORNOT | 20 |
+| OR | 136 |
+| XNOR | 7 |
+| XOR | 77 |
 
-## Logic Synthesis
-To be added.
+### Observation
 
-## Physical Design
-To be added.
+Yosys successfully synthesized the ALU RTL and converted its procedural logic into a gate-level representation.
 
-## Tools Used
-- Verilog HDL
-- Icarus Verilog
-- GTKWave
-- Yosys
-- OpenROAD / OpenLane
-- SKY130 PDK
-- KLayout
+The synthesized design contains 659 generic logic cells. These are technology-independent logic cells and do not directly represent the physical area of a fabricated chip.
 
-## Results
-To be added after implementation.
-
-## Learning Outcomes
-To be updated during the project.
+**Tool:** Yosys  
+**Top Module:** ALU_RTL  
+**Design Type:** Combinational ALU
